@@ -1,6 +1,5 @@
 package com.stock.invest.service.impl;
 
-import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.stock.invest.config.TiingoProperties;
 import com.stock.invest.exception.StockDataException;
